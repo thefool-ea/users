@@ -3,7 +3,7 @@
 52037452
 
 Auto Update Roboforex Clients:
-# Last updated: 2026-12-20 09:17:19 PM
+# Last updated: 2026-12-21 02:12:23 AM
 21581345
 21581350
 24224496
@@ -54,7 +54,6 @@ Auto Update Roboforex Clients:
 37381188
 37381597
 37381649
-37381689
 37382738
 37382773
 37382847
@@ -95,5 +94,3 @@ Auto Update Roboforex Clients:
 77053797
 77062721
 77062722
-37346059
-37346983
