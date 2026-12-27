@@ -69,7 +69,7 @@ PAID OR SPECIAL APPROVE:
 37359836
 
 Auto Update Roboforex Clients:
-# Last updated: 2026-12-27 07:25:51 AM
+# Last updated: 2026-12-27 01:55:00 PM
 30281784
 52036765
 21581345
@@ -161,5 +161,3 @@ Auto Update Roboforex Clients:
 37355952
 37381597
 37399359
-37346059
-37346983
